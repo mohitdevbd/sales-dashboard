@@ -1,16 +1,34 @@
 # Sales Dashboard
 
-Select sample-sales.xlsx to load 24 fictional sales. The workbook total is $51,600. The share button copies the application URL only.
+![React](https://img.shields.io/badge/React-BBFF39?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-151815?style=flat-square) ![Vite](https://img.shields.io/badge/Vite-151815?style=flat-square) ![Sales analytics](https://img.shields.io/badge/Sales%20analytics-151815?style=flat-square)
+
+Turn Excel orders into interactive sales charts, buyer rankings and side-by-side comparisons.
+
+## Check a sales report
+
+1. Select [sample-sales.xlsx](./sample-sales.xlsx) in the file picker.
+2. Confirm **24 orders** and **$51,600** in total sales before narrowing the results.
+3. Find the leading buyer in the ranking table, then open the comparison view to explore the differences.
+
+> [!NOTE]
+> The workbook contains fictional orders. Sharing copies only the app URL. Anyone reproducing the report needs to load the workbook separately.
 
 ## Run locally
 
-Use Node.js 22.13+ or 24 and npm.
+Use Node.js 22.13+ or 24 and npm. From the repository root, run
 
-    npm ci --legacy-peer-deps
-    npm run dev
+```bash
+npm ci --legacy-peer-deps
+npm run dev
+```
 
-Open the local URL printed by the development server. Use npm run build to create a production bundle.
+Open the URL printed in the terminal. Run `npm run build` to create a production build.
 
-## Usage notes
+## Explore the code
 
-Use only fictional data in a fresh test profile. Sample users are public examples, not authentication. This copy is isolated from the original backend. It requires no API keys or environment files. Some frontends use third-party fonts, images, scripts or browser storage. Do not connect a production service or enter private information.
+- [Excel parser](./utils/excelParser.ts)
+- [Comparison view](./components/CompareTab.tsx)
+
+---
+
+[More projects by Mohit](https://github.com/mohitdevbd?tab=repositories)
