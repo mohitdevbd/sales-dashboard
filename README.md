@@ -4,6 +4,21 @@
 
 Turn Excel orders into interactive sales charts, buyer rankings and side-by-side comparisons.
 
+[**Live preview ↗**](https://mohitdevbd.github.io/mohitdevbd/sales-dashboard/) &nbsp; · &nbsp; [**Case study**](https://mohitdevbd.github.io/mohitdevbd/sales-dashboard/case/) &nbsp; · &nbsp; [All projects](https://mohitdevbd.github.io/mohitdevbd/)
+
+[![Sales Dashboard — desktop and mobile screenshots](https://raw.githubusercontent.com/mohitdevbd/mohitdevbd/47fb55887fa94fe7d5e511b644cbcfc7dd968c1a/docs/screens/sales-dashboard.jpg)](https://mohitdevbd.github.io/mohitdevbd/sales-dashboard/)
+
+## Case study · Finding the buyers behind a sales total
+
+**The challenge**  
+A sales lead wants to know which buyers account for the order book. A spreadsheet total alone cannot show how concentrated sales are.
+
+**Design decisions**  
+I connected one Excel import to the headline figures, charts and buyer ranking so the team can inspect the same orders at different levels.
+
+**What you can verify**  
+The included 24 fictional orders total $51,600. Check that figure first, then use the ranking to identify the largest buyer and inspect the comparison view.
+
 ## Check a sales report
 
 1. Select [sample-sales.xlsx](./sample-sales.xlsx) in the file picker.
