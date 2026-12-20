@@ -248,7 +248,7 @@ export const parseExcelFile = async (file: File): Promise<DashboardData> => {
             buyerRankings,
             dateRange,
             rawCount: records.length,
-            reportTitle: 'DEMO TEXTILE Sales Dashboard',
+            reportTitle: 'SAMPLE TEXTILE Sales Dashboard',
             reportDescription: 'Analysis based on TOTAL column.',
             monthlyTotals
         });

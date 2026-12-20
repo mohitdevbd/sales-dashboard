@@ -96,7 +96,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ data, onBack, isSharedView
                         <span className="font-bold text-white">D</span>
                     </div>
                     <div>
-                        <h1 className="text-lg font-bold tracking-tight leading-tight">DEMO TEXTILE</h1>
+                        <h1 className="text-lg font-bold tracking-tight leading-tight">SAMPLE TEXTILE</h1>
                         <p className="text-[10px] text-slate-400 uppercase tracking-wider">Analytics Portal</p>
                     </div>
                 </div>
@@ -135,7 +135,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ data, onBack, isSharedView
               <div className="fixed inset-0 bg-slate-900/50 backdrop-blur-sm" onClick={() => setIsMobileMenuOpen(false)}></div>
               <aside className="relative w-64 bg-slate-900 text-white flex flex-col h-full shadow-2xl animate-slideInLeft">
                   <div className="p-6 border-b border-slate-800 flex justify-between items-center">
-                      <span className="font-bold text-xl">DEMO TEXTILE</span>
+                      <span className="font-bold text-xl">SAMPLE TEXTILE</span>
                       <button onClick={() => setIsMobileMenuOpen(false)} className="text-slate-400 hover:text-white">
                           <X size={24} />
                       </button>
@@ -252,7 +252,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ data, onBack, isSharedView
                               <div>
                                   <div className="flex items-center gap-2 mb-1">
                                       <div className="w-6 h-6 bg-blue-600 rounded flex items-center justify-center text-white font-bold text-xs">D</div>
-                                      <span className="font-bold text-slate-900 tracking-wider text-sm">DEMO TEXTILE</span>
+                                      <span className="font-bold text-slate-900 tracking-wider text-sm">SAMPLE TEXTILE</span>
                                   </div>
                                   <h1 className="text-2xl font-bold text-slate-900">{displayTitle}</h1>
                                   {displayDesc && <p className="text-slate-600 mt-2 text-sm">{displayDesc}</p>}
@@ -269,7 +269,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ data, onBack, isSharedView
                   <div className="hidden print:block mb-8 border-b-2 border-slate-800 pb-4">
                       <div className="flex justify-between items-end">
                           <div>
-                              <h1 className="text-4xl font-bold text-slate-900">DEMO TEXTILE</h1>
+                              <h1 className="text-4xl font-bold text-slate-900">SAMPLE TEXTILE</h1>
                               <h2 className="text-2xl text-slate-600 mt-2">{displayTitle}</h2>
                           </div>
                           <div className="text-right">
@@ -338,7 +338,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ data, onBack, isSharedView
                   {/* Footer - Developer Credit */}
                   <div className="mt-12 pt-6 border-t border-slate-200 text-center text-slate-400 text-sm pb-8">
                       <p>
-                          Developed by <a href="https://example.org" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-600 hover:underline font-medium">Demo Studio</a>
+                          Developed by <a href="https://example.org" target="_blank" rel="noopener noreferrer" className="text-blue-500 hover:text-blue-600 hover:underline font-medium">Sample Studio</a>
                       </p>
                   </div>
               </div>

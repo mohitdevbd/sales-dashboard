@@ -14,7 +14,7 @@ build/
 *.db
 *.csv
 *.xls*
-!demo-sales.xlsx
+!sample-sales.xlsx
 *.pdf
 *.zip
 local.properties

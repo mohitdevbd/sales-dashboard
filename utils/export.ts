@@ -6,7 +6,7 @@ export const exportToExcel = (data: DashboardData) => {
 
   // --- Sheet 1: Overview ---
   const summaryData = [
-    ["DEMO TEXTILE Sales Dashboard Report"],
+    ["SAMPLE TEXTILE Sales Dashboard Report"],
     ["Generated On", new Date().toLocaleString()],
     ["Date Range", data.dateRange],
     [], // spacer

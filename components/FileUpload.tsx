@@ -45,7 +45,7 @@ export const FileUpload: React.FC<FileUploadProps> = ({ onDataProcessed }) => {
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-blue-100 mb-4">
             <FileSpreadsheet className="w-8 h-8 text-blue-600" />
           </div>
-          <h1 className="text-2xl font-bold text-slate-900">DEMO TEXTILE Sales Dashboard</h1>
+          <h1 className="text-2xl font-bold text-slate-900">SAMPLE TEXTILE Sales Dashboard</h1>
           <p className="text-slate-500 mt-2">Upload your Excel file to generate the report.</p>
         </div>
 
